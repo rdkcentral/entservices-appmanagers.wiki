@@ -1,5 +1,5 @@
 # Overview
-The Resource Monitor is responsible for reclaiming system RAM and GPU memory to launch a new application.  It achieves this by suspending, hibernating, and terminating running applications.
+The Resource Monitor is responsible for reclaiming system RAM and GPU memory to launch a new application.  It achieves this by terminating running applications.
 
 ### Notification Methods
 | Method Name | Arguments | Description |
