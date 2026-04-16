@@ -4,7 +4,7 @@ The Resource Monitor is responsible for reclaiming system RAM and GPU memory to 
 ### Notification Methods
 | Method Name | Arguments | Description |
 |----------|----------|----------|
-| onRequestReconciliationComplete | appInstanceId - uint_128 (UUID) <br><br> targetRamAchieved - boolean | Triggered when requestReconciliation is complete |
+| onRequestReconciliationComplete | appId - string <br><br> targetRamAchieved - boolean | Triggered when requestReconciliation is complete |
 
 ### Interface Methods
 
