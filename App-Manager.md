@@ -100,12 +100,3 @@ Priority is for preloading and keep loaded.
 
 Time is used for moving apps to hibernated state.
 
-
-
-| Property Name | Type | Description |
-|----------|----------|----------|
-| maxRunningApps | integer | Provides access to the the maximum number of apps to maintain in the running or suspended state.|
-| maxHibernatedApps | integer | Provides access to the the maximum number of apps to maintain in the hibernated state. |
-| maxHibernatedFlashUsage | integer | Provides access to the the max size of flash to use for hibernated apps. The value is in mebibytes. |
-| maxInactiveRamUsage | integer | Provides access to the the max amount of ram available for inactive apps. The value is in mebibytes. |
-
