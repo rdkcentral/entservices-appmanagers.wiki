@@ -30,6 +30,7 @@ This is pretty much the information coming from the Lifecycle Manager.
 | appId | Yes | The ID of an app |
 | activeSessionId | Yes | A session id representing the instance of this application when active.  This is only present when active (ACTIVE, ACTIVATE_REQUESTED, and DEACTIVATE_REQUESTED).  This is optionally returned. |
 | appProperties| Yes | A key/value pair hash of app properties |
+| lastLifecyleStateChangedTime | Yes | epoch time |
 
 ### Notification Methods
 | Method Name | Arguments | Description |
