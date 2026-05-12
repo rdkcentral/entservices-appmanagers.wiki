@@ -461,6 +461,8 @@ None
 | generateKey | clientId - string (optional) <br><br> keys - array <br> -- keyCode- integer <br> --modifiers - array of string with modifier names ("shift", "alt", "ctrl", etc) <br> --delay - float| returns: Core::ERROR_NONE on success and Core::ERROR_GENERAL on error | Triggers the key events (key press and release). |
 | setZOrder | clientId - string <br><br> zOrder - integer| returns: Core::ERROR_NONE on success and Core::ERROR_GENERAL on error | Sets the z-order of an app |
 | getZOrder | clientId - string | returns: Core::ERROR_NONE on success and Core::ERROR_GENERAL on error | Returns the z-order of an app |
+| setOpacity | clientId - string <br><br> opacity - float | returns: Core::ERROR_NONE on success and Core::ERROR_GENERAL on error | Sets the opacity (0.0-1.0) of an app |
+| getOpacity | clientId - string | returns: Core::ERROR_NONE on success and Core::ERROR_GENERAL on error | Returns the opacity of an app |
 | enableInactivityReporting | enable - boolean | returns: Core::ERROR_NONE on success and Core::ERROR_GENERAL on error  | Enable inactivity reporting |
 | setInactivityInterval | interval - integer (in minutes) | returns: Core::ERROR_NONE on success and Core::ERROR_GENERAL on error  | Sets the inactivity notification interval.  The interval is in minutes |
 | resetInactivityTime | None | returns: Core::ERROR_NONE on success and Core::ERROR_GENERAL on error  | Resets the inactivity notification time to 0. |
