@@ -96,6 +96,7 @@ This interface is used to generate JSON-RPC code. This API is used by the system
 | config | packageId - String <br><br> version - String| returns: Core::ERROR_NONE on success and Core::ERROR_GENERAL on error <br><br> configObject - Runtime Config Object | |
 | packageState | packageId - String <br><br> version - string | returns: Core::ERROR_NONE on success and Core::ERROR_GENERAL on error <br><br> state - enum ( <br><br> Installing <br><br> InstallationBlocked <br><br> Installed <br><br> UnInstalling <br><br> UnInstalled <br><br> ) | If no package is installed it should throw an error. |
 | getInstalledHomeApps | | returns: Array  <br><br> [{ <br><br> packageId - string <br><br> version - string <br><br> },...] | Returns list of Home Apps if more than one is installed |
+| getStorageInformation | | returns: Object <br><br> { quotaKb : unint32_t, "usedKb": uint32_t } | Returns the available storage information on an installed directory partition |
 
 
 ## IPackageHandler Interface
