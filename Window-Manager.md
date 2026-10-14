@@ -62,11 +62,29 @@ Below are the Firebolt shell, surface, and window manager APIs available using W
 ```
 <request name="get_firebolt_surface">
     <description summary="create a firebolt shell surface from a surface">
-        Create a firebolt_surface wrapper around wl_surfaces
+        Create a firebolt_surface wrapper around wl_surfaces.  This API cannot be used to create video surfaces
     </description> 
     <arg name="id" type="int" />     
     <arg name="surface" type="uint"/>
     <arg name="type" type="uint" enum="firebolt_surface_type"/>
+</request>
+```
+
+```
+<request name="get_firebolt_video_surface">
+    <description summary="create a firebolt shell video surface from a surface">
+        Create a firebolt_surface wrapper around wl_surfaces
+    </description> 
+    <arg name="id" type="int" />     
+    <arg name="surface" type="uint"/>
+    <arg name="video_capabilities" type="string"/>
+</request>
+```
+
+```
+<request name="get_firebolt_video_capabilities">
+    <description summary="create a firebolt shell surface from a surface">
+    </description>
 </request>
 ```
 
@@ -104,6 +122,30 @@ Below are the Firebolt shell, surface, and window manager APIs available using W
    </description>
 </event>
 ```
+
+```
+<event name="firebolt_video_capabilities">
+   <description summary="sent on reply to get_firebolt_video_capabilities">
+   </description>
+   <arg name="video_planes" type="string" summary="list of available video planes along with their capabilities.  this will be in JSON format"/>
+</event>
+```
+
+```
+JSON Format:
+"videoPlanes": [
+    "video0": {
+      "maxResolution":4k,
+      "colorSpace":["dolbyVision", "hdr10", "hdr10plus", "hlg", "sdr"]
+    },
+    "video1": {
+      "maxResolution":"1920x1080",
+      "colorSpace":["dolbyVision", "hdr10", "hdr10plus", ...]
+    }
+  ]
+}
+```
+    
 
 
 ## Interface: firebolt_surface
